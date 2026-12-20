@@ -1,0 +1,6 @@
+{
+  "name": "SafeGuard",
+  "description": "Local VPN adult content and app blocker with on-device DNS filtering",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
